@@ -4,7 +4,7 @@
 # matches the tag its readme names. Dry run by default: it lists what would change.
 # --apply writes, and removes target files that are not in the source.
 #   bin/sync.sh <plugin-dir> [--dest=vendor/codestar-framework] [--exclude=field1,field2]
-#               [--ref=v2.3.1-bpl.1] [--apply] [--force]
+#               [--ref=v2.3.1-bpl.2] [--apply] [--force]
 # It refuses, unless --force, when the plugin may use a removed field, when an excluded field
 # looks used, or when the target folder doesn't exist.
 set -euo pipefail

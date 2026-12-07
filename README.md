@@ -33,10 +33,10 @@ This folder sits next to the plugins, like `bpl-tools`. The framework lives in a
 bin/fields-used.sh ../my-plugin
 
 # 2. Dry run: list what would change in ../my-plugin/vendor/codestar-framework
-bin/sync.sh ../my-plugin --ref=v2.3.1-bpl.1 --exclude=gallery,sorter,palette
+bin/sync.sh ../my-plugin --ref=v2.3.1-bpl.2 --exclude=gallery,sorter,palette
 
 # 3. Write it
-bin/sync.sh ../my-plugin --ref=v2.3.1-bpl.1 --exclude=gallery,sorter,palette --apply
+bin/sync.sh ../my-plugin --ref=v2.3.1-bpl.2 --exclude=gallery,sorter,palette --apply
 ```
 
 - The copy comes from a git tag (`--ref`; default `HEAD`), never from uncommitted files, so what a plugin ships matches the tag its readme names.

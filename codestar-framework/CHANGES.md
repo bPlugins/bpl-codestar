@@ -1,6 +1,6 @@
 # Changes from Codestar Framework 2.3.1
 
-This copy is based on Codestar Framework 2.3.1, Premium edition (https://codestarframework.com/), licensed GPLv2. bPlugins changed it in 2026 so it can ship in plugins hosted on WordPress.org. Every modified file carries a one-line notice that points here.
+This copy is based on Codestar Framework 2.3.1, Premium edition (https://codestarframework.com/), licensed GPLv2 (the licence text is in `LICENSE.txt` in this folder). bPlugins changed it in 2026 so it can ship in plugins hosted on WordPress.org. Every modified file carries a one-line notice that points here.
 
 ## Removed
 
@@ -16,6 +16,7 @@ This copy is based on Codestar Framework 2.3.1, Premium edition (https://codesta
 
 ## Security
 
+- **Request data:** the options save reads only its own four keys from `$_POST`, never the whole array.
 - **Saving:** admin options save only for users with the page's `menu_capability`, and network storage also needs `manage_network_options`. Default values are written only for those users.
 - **Metaboxes:** save only with `edit_post` on the post, only on the post types the metabox is registered for, never on revisions. The nonce action includes the metabox ID. Input is unslashed when read and slashed again for `update_post_meta()`.
 - **Backup:** export, import and reset check the page's capability first and then a nonce bound to the page. They work only for options pages that show a backup field and store their data in the options table. Imported values go through each field's sanitize and validate, like a normal save, and unknown keys are dropped.
